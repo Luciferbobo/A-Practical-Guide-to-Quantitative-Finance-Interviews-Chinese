@@ -1,10 +1,15 @@
-# A-Practical-Guide-to-Quantitative-Finance-Interviews-Chinese
+# quant-interviews-zh
 
-A Practical Guide to Quantitative Finance Interviews 中文版 | 绿皮书中文版
+《量化金融面试实用指南》（绿皮书中文版）
+*A Practical Guide to Quantitative Finance Interviews* · Xinfeng Zhou
 
-在线阅读 ⬇️ 
+## 阅读
 
-https://luciferbobo.github.io/A-Practical-Guide-to-Quantitative-Finance-Interviews-Chinese
+- [EPUB 电子书](output/epub/quant-interviews-zh.epub)
+- [PDF 电子书](output/pdf/quant-interviews-zh.pdf)
+- [上游在线阅读](https://luciferbobo.github.io/A-Practical-Guide-to-Quantitative-Finance-Interviews-Chinese)
+
+两个离线版本均包含前言和全部七章，已展开解答并内嵌公式。
 
 ## 声明
 
